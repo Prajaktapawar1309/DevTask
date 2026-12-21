@@ -594,9 +594,17 @@ Never commit:
 - Expanded automated integration and security testing.
 - Cloud deployment with continuous integration and delivery.
 
-## 17. Project Screenshots
 
-Application screenshots demonstrate the manager and developer workspaces, authentication, project management, task management, workload recommendations, deadline monitoring, notifications, and email reminder functionality.
+## 17. Project Demonstration
+
+The following document demonstrates the major application workflows,
+manager and developer dashboards, smart workload recommendations,
+deadline alerts, notifications, and automated email functionality.
+
+[View DevTask Project Demonstration (PDF)](docs/DevTask-finalDemonstration.pdf)
+
+**Privacy Note:** Personal names and identifying information have been
+anonymized in the screenshots for privacy purposes.
 
 ## 18. Conclusion
 
